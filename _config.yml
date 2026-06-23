@@ -1,0 +1,6 @@
+title: "The Codex Imperialis"
+description: "Official Archive of the [Insert Clan Name] Chapter"
+theme: jekyll-theme-minimal
+# For a more wiki-like look, you can change the theme to 'just-the-docs' later
+# remote_theme: just-the-docs/just-the-docs
+markdown: GFM   
